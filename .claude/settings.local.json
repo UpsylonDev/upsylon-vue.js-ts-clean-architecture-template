@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(pnpm add:*)",
+      "Bash(pnpm exec husky:*)",
+      "Bash(pnpm test:run:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
