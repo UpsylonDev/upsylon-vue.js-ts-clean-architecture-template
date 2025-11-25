@@ -10,10 +10,15 @@ coverage
 test-results
 playwright-report
 .playwright
+**/*.test.ts
+**/*.spec.ts
+vitest.config.ts
+playwright.config.ts
 
 # Git
 .git
 .gitignore
+.gitattributes
 
 # IDE
 .vscode
@@ -29,6 +34,7 @@ playwright-report
 # Documentation
 *.md
 !README.md
+docs
 
 # Logs
 logs
@@ -50,3 +56,8 @@ Thumbs.db
 
 # Claude
 .claude
+
+# Development files
+e2e
+Makefile
+docker-helper.ps1
