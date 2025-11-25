@@ -2,9 +2,9 @@ name: CI - Run Tests
 
 on:
   push:
-    branches: [main]
+    branches: [main, recette]
   pull_request:
-    branches: [main]
+    branches: [main, recette]
 
 jobs:
   test:
