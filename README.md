@@ -1,6 +1,6 @@
 # Vue 3 + TypeScript + Vite + Pinia (DDD Template)
 
-This template provides a production-ready Vue 3 application with **Domain-Driven Design (DDD)** architecture. It includes TypeScript, comprehensive testing, and code quality tools.
+This template provides a production-ready Vue 3 application with **Domain-Driven Design (DDD)** architecture. It includes TypeScript, TailwindCSS, comprehensive testing, and code quality tools.
 
 Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
 
@@ -9,6 +9,7 @@ Learn more about the recommended Project Setup and IDE Support in the [Vue Docs 
 - **🏗️ DDD Architecture** - Domain-Driven Design with layered architecture (Domain, Application, Infrastructure, UI)
 - **Vue 3** - Latest Vue framework with Composition API
 - **TypeScript** - Type safety with strict configuration
+- **TailwindCSS** - Utility-first CSS framework
 - **Vite** - Lightning-fast build tool and dev server
 - **Pinia** - Official state management library
 - **ESLint** - Code quality and best practices enforcement
